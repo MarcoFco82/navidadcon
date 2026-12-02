@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build",
+    "build": "next build && node scripts/sin-mapas.mjs",
     "start": "next start",
     "lint": "next lint",
     "preview": "npx wrangler dev",
